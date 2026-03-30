@@ -1,0 +1,1 @@
+{"uuid":"13ead2ed-290e-40ee-b860-7d24ca2466e6","name":"Default Suite","children":["9a5ba8e5-6eeb-478b-9323-e359a45d99bd"],"befores":[],"afters":[{"name":"generateReport","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1772920178018,"stop":1772920178031}],"start":1772920149139,"stop":1772920178032}

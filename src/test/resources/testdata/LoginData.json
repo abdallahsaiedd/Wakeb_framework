@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "username": "admin@wakeb.tech",
+    "password": "password"
+  },
+  "invalidUser": {
+    "username": "wrongUser",
+    "password": "wrongPass"
+  }
+}
